@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #canvas{
+            display: flex;
+            margin-inline: auto;
+            border: 1px solid black;
+        }
+        #player,#enemy,#death{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <img src="./public/character.png" id="player"></img>
+    <img src="./public/enemy.png" id="enemy"></img>
+    <img src="./public/death.png" id="death"></img>
+</body>
+<script src="main.js" type="module"></script>
+</html>
